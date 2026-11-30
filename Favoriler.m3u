@@ -170,3 +170,5 @@ http://exchange.cdnrdn.com:9090/TR/showmaxhd-tr/index.m3u8?token=filbox_oztnvqmf
 http://exchange.cdnrdn.com:9090/TR/brt1hd-tr/index.m3u8?token=filbox_oztnvqmfK83KS
 #EXTINF:-1,TV8 İnt
 http://exchange.cdnrdn.com:9090/TR/tv8int-tr/index.m3u8?token=filbox_oztnvqmfK83KS
+#EXTINF:-1,Kanal Avrupa
+http://exchange.cdnrdn.com:9090/TR/kanalavrupa-tr/index.m3u8?token=filbox_oztnvqmfK83KS
