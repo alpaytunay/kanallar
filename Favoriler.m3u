@@ -142,7 +142,7 @@ http://57.129.0.61:1990/stream/117/index.m3u8#all
 http://57.129.0.61:1990/stream/117/index.m3u8
 #EXTINF:-1 tvg-id="00sReplay.us@SD" tvg-logo="https://images.pluto.tv/channels/62ba60f059624e000781c436/colorLogoPNG.png" group-title="Movies",00s Replay
 https://jmp2.uk/plu-62ba60f059624e000781c436.m3u8
-#EXTINF:-1,HT Spor
+#EXTINF:-1 tvg-id="spgsorunhgejuu2",HT Spor
 http://exchange.cdnrdn.com:9090/TR/htsporhd-tr/index.m3u8?token=filbox_oztnvqmfK83KS
 #EXTINF:-1,Euro D
 http://exchange.cdnrdn.com:9090/TR/eurod-tr/index.m3u8?token=filbox_oztnvqmfK83KS
@@ -150,13 +150,13 @@ http://exchange.cdnrdn.com:9090/TR/eurod-tr/index.m3u8?token=filbox_oztnvqmfK83K
 http://exchange.cdnrdn.com:9090/TR/showturkhd-tr/index.m3u8?token=filbox_oztnvqmfK83KS
 #EXTINF:-1,Lider Haber
 http://exchange.cdnrdn.com:9090/TR-N/Lider_Haber_HD-tr/index.m3u8?token=filbox_oztnvqmfK83KS
-#EXTINF:-1,TGRT Haber
+#EXTINF:-1 tvg-id="qz2fp61itc8xm4g",TGRT Haber
 http://exchange.cdnrdn.com:9090/TR/tgrthaber-tr/index.m3u8?token=filbox_oztnvqmfK83KS
 #EXTINF:-1,TYT Türk
 http://exchange.cdnrdn.com:9090/TR/tytturkhd-tr/index.m3u8?token=filbox_oztnvqmfK83KS
-#EXTINF:-1,Cartoon Network
+#EXTINF:-1 tvg-id="1e86wcxlfqvru6z",Cartoon Network
 http://exchange.cdnrdn.com:9090/TR/cartoonnetwork-tr/index.m3u8?token=filbox_oztnvqmfK83KS
-#EXTINF:-1,TRT Çocuk
+#EXTINF:-1 tvg-id="ybv52n8pldp0lfq",TRT Çocuk
 http://exchange.cdnrdn.com:9090/TR-N/TRT_COCUK_HD-tr/index.m3u8?token=filbox_oztnvqmfK83KS
 #EXTINF:-1,Köy TV
 http://exchange.cdnrdn.com:9090/TR/koytv-tr/index.m3u8?token=filbox_oztnvqmfK83KS
