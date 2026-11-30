@@ -166,3 +166,5 @@ http://exchange.cdnrdn.com:9090/TR/agrotv-tr/index.m3u8?token=filbox_oztnvqmfK83
 http://exchange.cdnrdn.com:9090/TR/brt2hd-tr/index.m3u8?token=filbox_oztnvqmfK83KS
 #EXTINF:-1,Show Max
 http://exchange.cdnrdn.com:9090/TR/showmaxhd-tr/index.m3u8?token=filbox_oztnvqmfK83KS
+#EXTINF:-1,BRT 1
+http://exchange.cdnrdn.com:9090/TR/brt1hd-tr/index.m3u8?token=filbox_oztnvqmfK83KS
