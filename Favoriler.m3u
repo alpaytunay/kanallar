@@ -232,3 +232,9 @@ https://tv.broadcasting.ro/kisstv/a629c031-2170-4ee9-a36d-87a891aa3131_output_0.
 http://iptv.supertv.ro:8000/play/a001/index.m3u8
 #EXTINF:-1 tvg-logo="https://r.resimlink.com/aSpDT9u.png" group-title="MÜZİK KANALLARI",TELEVOLE TV
 https://host.onlineradyotv.net:8081/televolemagazin/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="c_1792243315585_p9o4q" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg2EP8S-924P-padOBRFojwt1R_GZq5BezAHj9T8YWN-oHWbjUqFHGxRNqczPOfi_MUEtqAnnXpShhuVjPf5A2852VRfTnqqKkAcbac7aP9bpFGxnoIhg0U5_D6fVWz0PG6D0wqS-vMoqTtR0p1xMYlKPnnREPAFwxW7MFcVQmTZH_KNNA/s1600/11.jpg" group-title="Haber",TR-TV 100 HD
+https://ensonhaber-live.ercdn.net/tv100/tv100.m3u8
+#EXTINF:-1 tvg-id="c_1792251870164_p5imh" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh3_wwS94wbuDaHe802rEjI0TVwfKnB1gpsgxTnhXWDPm1OmHuWxcqGb86nQ05lTN23AjaJM0WXS8qNrK56a1M1AWo-I0JSyrBgD9kQKrpSfac_6WYQDTRtHZ4TeHZBIghTEb0cJddsl51ZIUGPeUWknk0ESYlsT8bZ0r2_tAq24bc37ZI/s1600/5.jpg" group-title="Haber",TR-ULUSAL TV
+https://internettv.guventechnology.com/hls/ulusaltv/index.m3u8
+#EXTINF:-1 tvg-id="c_1792251870164_s7h2s" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhrtYGS_vFbllYa3boi17WgASaoo9XBpP6zfUamxhroYYM7DbpJAWCfnKPOQ5F09dfA5GugQCKhGNH7RT1V0IKTzVouJTsxoHQwVJ5UdCFsF4hIyXF6N07mMMSbRJI-5Q298lKTOeOw41fPDRq5mTAjPARWWgQKezHakbfo-ocMBNJr118/s1600/7.jpg" group-title="Haber",TR-KANAL B
+https://tv.kanalb.tr/hls/kanalb/1_2/index.m3u8
