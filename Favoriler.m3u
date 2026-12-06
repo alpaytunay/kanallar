@@ -148,10 +148,6 @@ http://exchange.cdnrdn.com:9090/TR-N/Lider_Haber_HD-tr/index.m3u8?token=filbox_o
 http://exchange.cdnrdn.com:9090/TR/tgrthaber-tr/index.m3u8?token=filbox_oztnvqmfK83KS
 #EXTINF:-1,TYT Türk
 http://exchange.cdnrdn.com:9090/TR/tytturkhd-tr/index.m3u8?token=filbox_oztnvqmfK83KS
-#EXTINF:-1 tvg-id="1e86wcxlfqvru6z",Cartoon Network
-http://exchange.cdnrdn.com:9090/TR/cartoonnetwork-tr/index.m3u8?token=filbox_oztnvqmfK83KS
-#EXTINF:-1 tvg-id="ybv52n8pldp0lfq",TRT Çocuk
-http://exchange.cdnrdn.com:9090/TR-N/TRT_COCUK_HD-tr/index.m3u8?token=filbox_oztnvqmfK83KS
 #EXTINF:-1,Köy TV
 http://exchange.cdnrdn.com:9090/TR/koytv-tr/index.m3u8?token=filbox_oztnvqmfK83KS
 #EXTINF:-1,Agro TV
@@ -198,5 +194,3 @@ https://listen.powerapp.com.tr/plove/love.smil/chunks.m3u8
 #EXTINF:0,Power Türk
 #EXTVLCOPT:network-caching=1000
 https://livetv.powerapp.com.tr/powerturkTV/powerturkhd.smil/playlists.m3u8
-#EXTINF:-1 tvg-id="A.HABER.HD.tr" tvg-name="A Haber" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/a-haber-tr.png" group-title="HABER KANALLARI",A Haber
-https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber.m3u8#all
