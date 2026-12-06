@@ -224,3 +224,7 @@ https://yt.alenkara.workers.dev/yt/sozcutelevizyonu.m3u8
 https://yt.alenkara.workers.dev/yt/StarTVResmi.m3u8
 #EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/cLKgkpYAa2ebb0i0r0tRIrEwsytAyj9NEq6al0OQuhVh4QoVuClFzF1ODvSigcOpiXCyuo15Ew" group-title="ULUSAL",SHOW HD
 https://yt.alenkara.workers.dev/yt/showtv.m3u8
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/adxuo3wb.png" group-title="SİNEMA/DİZİ KANALLARI",FİX TV
+https://yayin.venomlink.com/live/mystream/main_stream.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/wT6V9GD3/37586347-ico.png" group-title="SİNEMA/DİZİ KANALLARI",FİLMSCREEN İNTERNATİONAL
+https://edge-e3.evrideo.tv/f2dcbecf-5af0-47db-a82e-032112050a23_1000027346_HLS/manifest.m3u8
