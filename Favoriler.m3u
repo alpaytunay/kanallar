@@ -194,3 +194,9 @@ https://listen.powerapp.com.tr/plove/love.smil/chunks.m3u8
 #EXTINF:0,Power Türk
 #EXTVLCOPT:network-caching=1000
 https://livetv.powerapp.com.tr/powerturkTV/powerturkhd.smil/playlists.m3u8
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/p5dbJEyswRhx8ebhvf6T-4rmFZTkCiDrSdxb8K7cIoTOQesJ7Co022PxqMHl0vAYOARjaZ5LRBY" group-title="BELGESEL",Nat Geo Animals
+https://yt.alenkara.workers.dev/yt/NatGeoAnimals.m3u8
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/4o29ZduZnGmxuRtqNf50bJtzmUtWaeh4W4cYuEXvQBz887R75UMRboX4zbNe71EO4hGgwwnr" group-title="BELGESEL",National Geographic
+https://yt.alenkara.workers.dev/yt/NatGeo.m3u8
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/vKoRCXW-DXApKXgoss_Sy50WilIi5Dk5jMHWJzvW2AkP8s4zpxvslHuKmSrzrSVxdX9ll8nX" group-title="BELGESEL",Discovery
+https://yt.alenkara.workers.dev/yt/discovery.m3u8
