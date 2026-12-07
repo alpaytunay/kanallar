@@ -248,7 +248,23 @@ https://listen.powerapp.com.tr/pturkslow/slow.smil/playlist.m3u8
 https://live.artidijitalmedya.com/artidijital_ciftcitv/ciftcitv/chunks.m3u8
 #EXTINF:-1 tvg-name="TRT 2 (Kültür & Belgesel)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/trt-2-tr.png" group-title="Belgesel",TRT 2 (Kültür & Belgesel)
 https://tv-trt2.medya.trt.com.tr/master.m3u8#belgesel
-#EXTINF:-1 tvg-id="c_1792856092631_s4zdy" tvg-logo="https://i.imgur.com/aeu5zIC.png" group-title="Belgesel",RU-RT Documentary
-https://rt-doc.rttv.com/dvr/rtdru/playlist.m3u8
-#EXTINF:-1 tvg-id="c_1792856092631_b0h31" tvg-logo="https://i.imgur.com/itRbMX3.png" group-title="Belgesel",RU-City Eden Kino Dok
-https://cityeden.catcast.tv/content/38354/index.m3u8
+#EXTINF:0,GZT
+#EXTVLCOPT:network-caching=1000
+https://gzttv-live.lg.mncdn.com/gzttv-live/gzttv/chunklist_w723319856.m3u8
+#EXTINF:0,SDM
+#EXTVLCOPT:network-caching=1000
+https://host.onlineradyotv.net:8081/sdmtv/tracks-v1a1/mono.m3u8
+#EXTINF:0,Bİ TV
+https://bikanal-live.ercdn.net/bikanal/bikanal_1080p.m3u8
+#EXTINF:0,BENGÜ TÜRK
+#EXTVLCOPT:network-caching=1000
+https://tv.ensonhaber.com/benguturk/benguturk.m3u8
+#EXTINF:0,TYT TÜRK
+#EXTVLCOPT:network-caching=1000
+https://tytturk-live.ercdn.net/tytturk/tytturk_1080p.m3u8
+#EXTINF:0,BLOOMBERG HT
+#EXTVLCOPT:network-caching=1000
+https://tv.ensonhaber.com/bloomberght/bloomberght.m3u8
+#EXTINF:0,HABER GLOBAL
+#EXTVLCOPT:network-caching=1000
+https://ensonhaber-live.ercdn.net/haberglobal/haberglobal_720p.m3u8
