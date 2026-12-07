@@ -204,8 +204,6 @@ https://yt.alenkara.workers.dev/yt/bizimevtv2000.m3u8
 https://yt.alenkara.workers.dev/yt/tvbenguturk.m3u8
 #EXTINF:-1 tvg-logo="https://yt3.ggpht.com/ytc/AIdro_kYr_pJ26fMpoQPKgJEACBiddx9WO4CV4akUE8yBzhrHMg" group-title="HABER KANALLARI",Bloomberg HT
 https://yt.alenkara.workers.dev/yt/bloomberght.m3u8
-#EXTINF:-1 tvg-logo="https://yt3.ggpht.com/EDcyi5hZ1hX_gPI-QQGKqcBwsQlvuuD3hz-N8utLebWL0uLE9pqTzpS8jXW7J-lsUmEICR5K3w" group-title="HABER KANALLARI",ULUSAL KANAL
-https://yt.alenkara.workers.dev/yt/ulusalkanalTV.m3u8
 #EXTINF:-1 tvg-logo="https://yt3.ggpht.com/9Hqnz42k04uQF15nx0Dk9sh6JtLWtVtzMIxp_W4TuxtUB2cq2Q515dnD095_muJUBjUhtRz70sA" group-title="HABER KANALLARI",FLASH HABER
 https://yt.alenkara.workers.dev/yt/FlashTVMedya.m3u8
 #EXTINF:-1 tvg-logo="https://yt3.ggpht.com/5-coJeWxxU9a8VNXv-X7fXpclUFJk2a4KXLdOUSADNIRfJDM2Shmc1eybhHL6nS_nYz4_yKFWVk" group-title="HABER KANALLARI",KRT
@@ -259,9 +257,6 @@ https://bikanal-live.ercdn.net/bikanal/bikanal_1080p.m3u8
 #EXTINF:0 group-title="HABER KANALLARI",BENGÜ TÜRK
 #EXTVLCOPT:network-caching=1000
 https://tv.ensonhaber.com/benguturk/benguturk.m3u8
-#EXTINF:0 group-title="HABER KANALLARI",TYT TÜRK
-#EXTVLCOPT:network-caching=1000
-https://tytturk-live.ercdn.net/tytturk/tytturk_1080p.m3u8
 #EXTINF:0 group-title="HABER KANALLARI",BLOOMBERG HT
 #EXTVLCOPT:network-caching=1000
 https://tv.ensonhaber.com/bloomberght/bloomberght.m3u8
