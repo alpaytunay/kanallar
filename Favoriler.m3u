@@ -236,5 +236,19 @@ https://host.onlineradyotv.net:8081/televolemagazin/tracks-v1a1/mono.m3u8
 https://ensonhaber-live.ercdn.net/tv100/tv100.m3u8
 #EXTINF:-1 tvg-id="c_1792251870164_p5imh" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh3_wwS94wbuDaHe802rEjI0TVwfKnB1gpsgxTnhXWDPm1OmHuWxcqGb86nQ05lTN23AjaJM0WXS8qNrK56a1M1AWo-I0JSyrBgD9kQKrpSfac_6WYQDTRtHZ4TeHZBIghTEb0cJddsl51ZIUGPeUWknk0ESYlsT8bZ0r2_tAq24bc37ZI/s1600/5.jpg" group-title="Haber",TR-ULUSAL TV
 https://internettv.guventechnology.com/hls/ulusaltv/index.m3u8
-#EXTINF:-1 tvg-id="c_1792251870164_s7h2s" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhrtYGS_vFbllYa3boi17WgASaoo9XBpP6zfUamxhroYYM7DbpJAWCfnKPOQ5F09dfA5GugQCKhGNH7RT1V0IKTzVouJTsxoHQwVJ5UdCFsF4hIyXF6N07mMMSbRJI-5Q298lKTOeOw41fPDRq5mTAjPARWWgQKezHakbfo-ocMBNJr118/s1600/7.jpg" group-title="Haber",TR-KANAL B
-https://tv.kanalb.tr/hls/kanalb/1_2/index.m3u8
+#EXTINF:-1 tvg-id="c_1794135343097_pj8sx" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiVW1FKV2gCOVL_UchzJXZQPQVaFtKVQmAyAX52IfttbhGngTx_KW0EHyirmMK7wiIcHGrD29mY8-8uQHH9cWKrN7oc0iWmN2T7fUKiOIDvFmvi24Sm4C3uNbv7MzlrqB0v_Ork5olKU83bqU6SCSHKGGFsgrhblc6wT6R9oamDWhuMFB0/s1600/setmix.webp" group-title="Müzik",FA-Persiana SetMix
+https://setmixhls.persiana.live/hls/stream.m3u8?_ps=mw7pu3a4
+#EXTINF:-1 tvg-id="c_1793217468979_iljty" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLSCAZterNCjhNH9e34l0rNeU7BqqUDLShr81VqdMQXg&s" group-title="Müzik",EN-Qello Concerts by Stingray
+https://lotus.stingray.com/manifest/qello-qello001-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 tvg-id="c_1792358163948_2gqo2" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9WNvEigu0GwmGHavUXIcI2jqQb5Mwi0Q1C08kV9QXkT1PktekU0-hPyk&s=10" group-title="Müzik",EN-Afrobeats
+https://stream.ecable.tv/afrobeats/index.m3u8
+#EXTINF:-1 tvg-name="PowerTurk Slow" tvg-logo="https://i.ibb.co/R4pcKqK/powerturk-slow.png" group-title="Müzik",PowerTurk Slow
+https://listen.powerapp.com.tr/pturkslow/slow.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="Çiftçi TV" tvg-logo="https://i.imgur.com/CLzP4vL.png" group-title="Belgesel",Çiftçi TV
+https://live.artidijitalmedya.com/artidijital_ciftcitv/ciftcitv/chunks.m3u8
+#EXTINF:-1 tvg-name="TRT 2 (Kültür & Belgesel)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/trt-2-tr.png" group-title="Belgesel",TRT 2 (Kültür & Belgesel)
+https://tv-trt2.medya.trt.com.tr/master.m3u8#belgesel
+#EXTINF:-1 tvg-id="c_1792856092631_s4zdy" tvg-logo="https://i.imgur.com/aeu5zIC.png" group-title="Belgesel",RU-RT Documentary
+https://rt-doc.rttv.com/dvr/rtdru/playlist.m3u8
+#EXTINF:-1 tvg-id="c_1792856092631_b0h31" tvg-logo="https://i.imgur.com/itRbMX3.png" group-title="Belgesel",RU-City Eden Kino Dok
+https://cityeden.catcast.tv/content/38354/index.m3u8
