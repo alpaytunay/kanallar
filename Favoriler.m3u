@@ -7,30 +7,28 @@ https://demiroren.daioncdn.net/kanald/kanald.m3u8?app=kanald_web&ce=3#all
 http://exchange.cdnrdn.com:9090/TR/startvhd-tr/index.m3u8?token=filbox_oztnvqmfK83KS
 #EXTINF:-1 tvg-id="pvr08e5grfsebfw" group-title="ULUSAL KANALLAR",Show TV
 http://exchange.cdnrdn.com:9090/TR/showtvhd-tr/index.m3u8?token=filbox_oztnvqmfK83KS
+#EXTINF:-1 tvg-id="2zkzbuscxwyjc4k" group-title="ULUSAL KANALLAR",ATV
+http://exchange.cdnrdn.com:9090/TR/atvhd-tr/index.m3u8?token=filbox_oztnvqmfK83KS
 #EXTINF:-1 tvg-id="af0zo9et4xguwsk" group-title="ULUSAL KANALLAR",TRT 1
 http://exchange.cdnrdn.com:9090/TR/trt1hd-tr/index.m3u8?token=filbox_oztnvqmfK83KS
 #EXTINF:-1 tvg-id="TRT2.tr@SD" tvg-logo="https://i.imgur.com/iOCQdyD.png" group-title="Culture",TRT 2
 https://tv-trt2.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="TRTBelgesel.tr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/TRT_Belgesel_logo_%282019-%29.svg/960px-TRT_Belgesel_logo_%282019-%29.svg.png" group-title="ULUSAL KANALLAR",TRT Belgesel
 https://tv-trtbelgesel.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-id="2zkzbuscxwyjc4k" group-title="ULUSAL KANALLAR",ATV
-http://exchange.cdnrdn.com:9090/TR/atvhd-tr/index.m3u8?token=filbox_oztnvqmfK83KS
-#EXTINF:-1 tvg-id="fc29p3wbp8wkgo4" group-title="ULUSAL KANALLAR",A2
-http://exchange.cdnrdn.com:9090/TR/a2hd-tr/index.m3u8?token=filbox_oztnvqmfK83KS
 #EXTINF:-1 tvg-id="edf3lp61qexxxhl" group-title="ULUSAL KANALLAR",Beyaz TV
 http://exchange.cdnrdn.com:9090/TR/beyazhd-tr/index.m3u8?token=filbox_oztnvqmfK83KS
-#EXTINF:-1 tvg-id="CNBCe.tr@SD" tvg-logo="https://s.cnbce.com/dist/images/logo-nav.png" group-title="SPOR",CNBC-e
+#EXTINF:-1 tvg-id="CNBCe.tr@SD" tvg-logo="https://s.cnbce.com/dist/images/logo-nav.png" group-title="HABER KANALLARI",CNBC-e
 https://hnpsechtsc.turknet.ercdn.net/xpnvudnlsv/cnbc-e/cnbc-e.m3u8
 #EXTINF:-1 tvg-id="DreamTurk.tr@SD" tvg-logo="https://i.imgur.com/vJ8VaZi.png" group-title="MÜZİK KANALLARI",Dream Turk
 https://live.duhnet.tv/S2/HLS_LIVE/dreamturknp/playlist.m3u8
+#EXTINF:-1 tvg-id="fc29p3wbp8wkgo4" group-title="ULUSAL KANALLAR",A2
+http://exchange.cdnrdn.com:9090/TR/a2hd-tr/index.m3u8?token=filbox_oztnvqmfK83KS
 #EXTINF:-1 tvg-id="EdessaTV.tr@SD" tvg-logo="https://i.imgur.com/rhU6j9I.png" group-title="TOP 50",Edessa TV
 https://canli.edessatv.com/hls/stream.m3u8
 #EXTINF:-1 tvg-id="Ekoturk.tr@SD" tvg-logo="https://www.dsmart.com.tr/epg/images/0x60/5ffc18c6cfef0b15933a8b65" group-title="HABER KANALLARI",Ekoturk
 https://cdn.ekoturk.net/hls/master.m3u8
 #EXTINF:-1 tvg-id="FlashHaberTV.tr@SD" tvg-logo="" group-title="HABER KANALLARI",Flash Haber TV
 https://b01c02nl.mediatriple.net/videoonlylive/mtyycglqauzjhlive/broadcast_67c053c48829f.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="FX.tr@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/FX_International_logo.svg/960px-FX_International_logo.svg.png" group-title="SİNEMA/DİZİ KANALLARI",FX
-https://saran-live.ercdn.net/fx/index.m3u8
 #EXTINF:-1 tvg-id="HaberGlobal.tr@SD" tvg-logo="https://i.imgur.com/fu6XeGS.png" group-title="HABER KANALLARI",Haber Global
 https://tv.ensonhaber.com/haberglobal/haberglobal.m3u8
 #EXTINF:-1 tvg-id="HaberturkTV.tr@SD" tvg-logo="https://i.imgur.com/6Tw3rUp.png" group-title="HABER KANALLARI",Haberturk TV
@@ -119,9 +117,9 @@ https://ekoltv-live.ercdn.net/ekoltv/ekoltv.m3u8#top50
 https://live.duhnet.tv/S2/HLS_LIVE/dreamturknp/playlist.m3u8#top50
 #EXTINF:-1 group-title="BELGESEL",GZT
 http://exchange.cdnrdn.com:9090/TR/gzthd-tr/index.m3u8?token=filbox_oztnvqmfK83KS
-#EXTINF:-1 tvg-id="TRT.SPOR.HD.tr" tvg-name="TRT Spor" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/trt-spor-tr.png" group-title="TÜM KANALLAR (A-Z Sıralı)",TRT Spor
+#EXTINF:-1 tvg-id="TRT.SPOR.HD.tr" tvg-name="TRT Spor" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/trt-spor-tr.png" group-title="SPOR",TRT Spor
 https://tv-trtspor1.medya.trt.com.tr/master.m3u8#all
-#EXTINF:-1 tvg-name="TRT Spor Yıldız" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/trt-spor-yildiz-tr.png" group-title="TÜM KANALLAR (A-Z Sıralı)" tvg-id="1yyvuttcurbkcnr",TRT Spor Yıldız
+#EXTINF:-1 tvg-name="TRT Spor Yıldız" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/trt-spor-yildiz-tr.png" tvg-id="1yyvuttcurbkcnr" group-title="SPOR",TRT Spor Yıldız
 https://tv-trtspor2.medya.trt.com.tr/master.m3u8#all
 #EXTINF:-1 tvg-name="HTSpor TV" tvg-logo="https://www.htspor.com/images/manifest/social-share-logo.png" group-title="SPOR",HTSpor TV
 https://ciner.daioncdn.net/ht-spor/ht-spor.m3u8?app=web#top50
@@ -129,13 +127,12 @@ https://ciner.daioncdn.net/ht-spor/ht-spor.m3u8?app=web#top50
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor.m3u8#top50
 #EXTINF:-1 tvg-id="kazwkgx73ijjqob" group-title="SPOR",beIN Sports Haber
 http://exchange.cdnrdn.com:9090/TR-N/beIN_SPORTS_HABER_HD-tr/index.m3u8?token=filbox_oztnvqmfK83KS
-#EXTINF:-1 tvg-name="beIN Sports 1 Turk" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/27/BeinSports1.svg/revision/latest?cb=20230910184457" group-title="TÜM KANALLAR (A-Z Sıralı)",beIN Sports 1 Turk
-http://57.129.0.61:1990/stream/117/index.m3u8#all
-#EXTINF:-1 tvg-id="beINSports1Turk.tr@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/27/BeinSports1.svg/revision/latest?cb=20230910184457" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="SPOR",beIN Sports 1 Turk
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-http://57.129.0.61:1990/stream/117/index.m3u8
 #EXTINF:-1 tvg-id="spgsorunhgejuu2" group-title="SPOR",HT Spor
 http://exchange.cdnrdn.com:9090/TR/htsporhd-tr/index.m3u8?token=filbox_oztnvqmfK83KS
+#EXTINF:-1 tvg-logo="https://yt3.ggpht.com/43xh3uEvLl7kAKca-zFauATzT3spixqjb9v-cYBVxBLzbcbVj42iV3Msbpd5zXwN_w7jXdnzFq8" group-title="SPOR",aSPOR
+https://yt.alenkara.workers.dev/yt/ASpor.m3u8
+#EXTINF:-1 tvg-name="beIN Sports 1 Turk" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/27/BeinSports1.svg/revision/latest?cb=20230910184457" group-title="TÜM KANALLAR (A-Z Sıralı)",beIN Sports 1 Turk
+http://57.129.0.61:1990/stream/117/index.m3u8#all
 #EXTINF:-1 group-title="ULUSAL KANALLAR",Euro D
 http://exchange.cdnrdn.com:9090/TR/eurod-tr/index.m3u8?token=filbox_oztnvqmfK83KS
 #EXTINF:-1 group-title="ULUSAL KANALLAR",Show Türk
@@ -212,18 +209,12 @@ https://yt.alenkara.workers.dev/yt/krtcanli.m3u8
 https://yt.alenkara.workers.dev/yt/TVNET.m3u8
 #EXTINF:-1 tvg-logo="https://yt3.ggpht.com/Rh1aC6tWB_CLSqR2gRW8UPXfCsqZE-7m83CPpBNLk8CI6ybTGDNWy7jF7jFGkHIffyUEyF8BW38" group-title="HABER KANALLARI",CBC-e
 https://yt.alenkara.workers.dev/yt/cnbce.m3u8
-#EXTINF:-1 tvg-logo="https://yt3.ggpht.com/43xh3uEvLl7kAKca-zFauATzT3spixqjb9v-cYBVxBLzbcbVj42iV3Msbpd5zXwN_w7jXdnzFq8" group-title="SPOR",aSPOR
-https://yt.alenkara.workers.dev/yt/ASpor.m3u8
 #EXTINF:-1 tvg-logo="https://yt3.ggpht.com/_HznzWrS2cMaKa8Jp_uZhzWt7-25ijH7pZlXq45D9vapjDu5DRsh9uu0vfa2NH2Iayw5yxhaDQ" group-title="HABER KANALLARI",SOZCU
 https://yt.alenkara.workers.dev/yt/sozcutelevizyonu.m3u8
 #EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/RZMwSCEwuSYV3R0X10cizuB4Pf_FOPPJrI-JnKytQoAe6gdScle1iWxj-5ApcILVT2hFZmCa0w" group-title="ULUSAL KANALLAR",STAR
 https://yt.alenkara.workers.dev/yt/StarTVResmi.m3u8
 #EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/cLKgkpYAa2ebb0i0r0tRIrEwsytAyj9NEq6al0OQuhVh4QoVuClFzF1ODvSigcOpiXCyuo15Ew" group-title="ULUSAL KANALLAR",SHOW HD
 https://yt.alenkara.workers.dev/yt/showtv.m3u8
-#EXTINF:-1 tvg-logo="https://i.hizliresim.com/adxuo3wb.png" group-title="SİNEMA/DİZİ KANALLARI",FİX TV
-https://yayin.venomlink.com/live/mystream/main_stream.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/wT6V9GD3/37586347-ico.png" group-title="SİNEMA/DİZİ KANALLARI",FİLMSCREEN İNTERNATİONAL
-https://edge-e3.evrideo.tv/f2dcbecf-5af0-47db-a82e-032112050a23_1000027346_HLS/manifest.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/g0r005Nj/38369606-ico.png" group-title="MÜZİK KANALLARI",KİSS TV
 https://tv.broadcasting.ro/kisstv/a629c031-2170-4ee9-a36d-87a891aa3131_output_0.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/bNnv6d6Q/38883719-ico.png" group-title="MÜZİK KANALLARI",SUPER TV
@@ -249,6 +240,12 @@ https://tv-trt2.medya.trt.com.tr/master.m3u8#belgesel
 #EXTINF:0 group-title="BELGESEL",GZT
 #EXTVLCOPT:network-caching=1000
 https://gzttv-live.lg.mncdn.com/gzttv-live/gzttv/chunklist_w723319856.m3u8
+#EXTINF:-1 tvg-id="FX.tr@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/FX_International_logo.svg/960px-FX_International_logo.svg.png" group-title="SİNEMA/DİZİ KANALLARI",FX
+https://saran-live.ercdn.net/fx/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/adxuo3wb.png" group-title="SİNEMA/DİZİ KANALLARI",FİX TV
+https://yayin.venomlink.com/live/mystream/main_stream.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/wT6V9GD3/37586347-ico.png" group-title="SİNEMA/DİZİ KANALLARI",FİLMSCREEN İNTERNATİONAL
+https://edge-e3.evrideo.tv/f2dcbecf-5af0-47db-a82e-032112050a23_1000027346_HLS/manifest.m3u8
 #EXTINF:0 group-title="SİNEMA/DİZİ KANALLARI",SDM
 #EXTVLCOPT:network-caching=1000
 https://host.onlineradyotv.net:8081/sdmtv/tracks-v1a1/mono.m3u8
