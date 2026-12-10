@@ -203,16 +203,6 @@ https://yt.alenkara.workers.dev/yt/bloomberght.m3u8
 https://yt.alenkara.workers.dev/yt/FlashTVMedya.m3u8
 #EXTINF:-1 tvg-logo="https://yt3.ggpht.com/5-coJeWxxU9a8VNXv-X7fXpclUFJk2a4KXLdOUSADNIRfJDM2Shmc1eybhHL6nS_nYz4_yKFWVk" group-title="HABER KANALLARI",KRT
 https://yt.alenkara.workers.dev/yt/krtcanli.m3u8
-#EXTINF:-1 tvg-logo="https://yt3.ggpht.com/WJm8IMexX9Atd0eOkmHFXagUieCC43mZO1B-TQAhBYm8iR4H5do0Go_kYWz_g-bSYxx6yXZPycI" group-title="HABER KANALLARI",TVNET
-https://yt.alenkara.workers.dev/yt/TVNET.m3u8
-#EXTINF:-1 tvg-logo="https://yt3.ggpht.com/Rh1aC6tWB_CLSqR2gRW8UPXfCsqZE-7m83CPpBNLk8CI6ybTGDNWy7jF7jFGkHIffyUEyF8BW38" group-title="HABER KANALLARI",CBC-e
-https://yt.alenkara.workers.dev/yt/cnbce.m3u8
-#EXTINF:-1 tvg-logo="https://yt3.ggpht.com/_HznzWrS2cMaKa8Jp_uZhzWt7-25ijH7pZlXq45D9vapjDu5DRsh9uu0vfa2NH2Iayw5yxhaDQ" group-title="HABER KANALLARI",SOZCU
-https://yt.alenkara.workers.dev/yt/sozcutelevizyonu.m3u8
-#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/RZMwSCEwuSYV3R0X10cizuB4Pf_FOPPJrI-JnKytQoAe6gdScle1iWxj-5ApcILVT2hFZmCa0w" group-title="ULUSAL KANALLAR",STAR
-https://yt.alenkara.workers.dev/yt/StarTVResmi.m3u8
-#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/cLKgkpYAa2ebb0i0r0tRIrEwsytAyj9NEq6al0OQuhVh4QoVuClFzF1ODvSigcOpiXCyuo15Ew" group-title="ULUSAL KANALLAR",SHOW HD
-https://yt.alenkara.workers.dev/yt/showtv.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/g0r005Nj/38369606-ico.png" group-title="MÜZİK KANALLARI",KİSS TV
 https://tv.broadcasting.ro/kisstv/a629c031-2170-4ee9-a36d-87a891aa3131_output_0.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/bNnv6d6Q/38883719-ico.png" group-title="MÜZİK KANALLARI",SUPER TV
