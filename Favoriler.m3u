@@ -266,12 +266,6 @@ https://kanal7-live.daioncdn.net/kanal7/kanal7_1080p.m3u8
 https://tele1-live.ercdn.net/tele1/tele1.m3u8
 #EXTINF:-1 tvg-id="DMAX.tr@SD" group-title="Belgesel" tvg-logo="https://i.imgur.com/qmvMUq6.png",DMAX
 https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/dmaxhd.m3u8
-#EXTINF:-1 tvg-logo="",BEIN SPORTS MAX 2 (6)
-http://xbyte.lxi.be/vavo.php?ID=258968235
-#EXTINF:-1 tvg-logo="",BEIN SPORTS MAX 2 FHD (1)
-http://xbyte.lxi.be/vavo.php?ID=3407936242
-#EXTINF:-1 tvg-logo="",BEIN SPORTS MAX 2 HD (1)
-http://xbyte.lxi.be/vavo.php?ID=2212659820
 #EXTINF:-1 tvg-logo="",BEIN SPOTS1 SD (1)
 http://xbyte.lxi.be/vavo.php?ID=143239535
 #EXTINF:-1 tvg-logo="",CINE 1 (6)
