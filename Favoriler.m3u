@@ -13,6 +13,8 @@ http://exchange.cdnrdn.com:9090/TR/atvhd-tr/index.m3u8?token=filbox_oztnvqmfK83K
 http://exchange.cdnrdn.com:9090/TR/trt1hd-tr/index.m3u8?token=filbox_oztnvqmfK83KS
 #EXTINF:-1 tvg-id="TRT2.tr@SD" tvg-logo="https://i.imgur.com/iOCQdyD.png" group-title="Culture",TRT 2
 https://tv-trt2.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="w7x32brlcz26ibb" group-title="ULUSAL KANALLAR",TV8
+http://exchange.cdnrdn.com:9090/TR/tv8hd-tr/index.m3u8?token=filbox_oztnvqmfK83KS
 #EXTINF:-1 tvg-id="TRTBelgesel.tr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/TRT_Belgesel_logo_%282019-%29.svg/960px-TRT_Belgesel_logo_%282019-%29.svg.png" group-title="BELGESEL",TRT Belgesel
 https://tv-trtbelgesel.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="edf3lp61qexxxhl" group-title="ULUSAL KANALLAR",Beyaz TV
@@ -71,8 +73,6 @@ https://tv-trt1.medya.trt.com.tr/master.m3u8
 https://tv-trthaber.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="TRTMuzik.tr@SD" tvg-logo="https://i.imgur.com/JgUzRH8.png" group-title="MÜZİK KANALLARI",TRT Muzik
 https://tv-trtmuzik.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-id="w7x32brlcz26ibb" group-title="ULUSAL KANALLAR",TV8
-http://exchange.cdnrdn.com:9090/TR/tv8hd-tr/index.m3u8?token=filbox_oztnvqmfK83KS
 #EXTINF:-1 tvg-id="5i5mds6ap6h7m7w" group-title="ULUSAL KANALLAR",TV 100
 http://exchange.cdnrdn.com:9090/TR/tv100hd-tr/index.m3u8?token=filbox_oztnvqmfK83KS
 #EXTINF:-1 tvg-id="HABERTÜRK.tr" tvg-name="Habertürk TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/haberturk-tr.png" group-title="TÜM KANALLAR (A-Z Sıralı)",Habertürk TV
