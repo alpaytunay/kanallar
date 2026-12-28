@@ -13,8 +13,8 @@ https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_1080p.m3u8
 https://tv-trt1.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="TRT2.tr@SD" tvg-logo="https://i.imgur.com/iOCQdyD.png" group-title="Culture",TRT 2
 https://tv-trt2.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-id="w7x32brlcz26ibb" group-title="ULUSAL KANALLAR",TV8
-http://exchange.cdnrdn.com:9090/TR/tv8hd-tr/index.m3u8?token=filbox_oztnvqmfK83KS
+#EXTINF:-1 tvg-logo="",TV8 HD (1)
+http://xbyte.lxi.be/vavo.php?ID=1702470161
 #EXTINF:-1 tvg-id="TRTBelgesel.tr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/TRT_Belgesel_logo_%282019-%29.svg/960px-TRT_Belgesel_logo_%282019-%29.svg.png" group-title="BELGESEL",TRT Belgesel
 https://tv-trtbelgesel.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="BeyazTV.tr@SD" tvg-logo="https://i.imgur.com/uykIdML.png" group-title="Undefined",Beyaz TV (1080p)
@@ -368,6 +368,8 @@ http://exchange.cdnrdn.com:9090/TR/atvhd-tr/index.m3u8?token=filbox_oztnvqmfK83K
 http://exchange.cdnrdn.com:9090/TR/startvhd-tr/index.m3u8?token=filbox_oztnvqmfK83KS
 #EXTINF:-1 tvg-id="pvr08e5grfsebfw" group-title="ULUSAL KANALLAR",Show TV
 http://exchange.cdnrdn.com:9090/TR/showtvhd-tr/index.m3u8?token=filbox_oztnvqmfK83KS
+#EXTINF:-1 tvg-id="w7x32brlcz26ibb" group-title="ULUSAL KANALLAR",TV8
+http://exchange.cdnrdn.com:9090/TR/tv8hd-tr/index.m3u8?token=filbox_oztnvqmfK83KS
 #EXTINF:-1,NOW TV
 https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv.m3u8
 #EXTINF:-1 tvg-logo="",4K TR: EPIC DRAMA (1)
@@ -378,8 +380,6 @@ https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/s
 https://xbyte.lxi.be/vavo.php?ID=1134124382
 #EXTINF:-1 tvg-logo="",TV8 FHD (1)
 http://xbyte.lxi.be/vavo.php?ID=3849481299
-#EXTINF:-1 tvg-logo="",TV8 HD (1)
-http://xbyte.lxi.be/vavo.php?ID=1702470161
 #EXTINF:-1 tvg-logo="",TV8 RAW (1)
 http://xbyte.lxi.be/vavo.php?ID=1991010324
 #EXTINF:-1 tvg-logo="",TV8 SD (1)
