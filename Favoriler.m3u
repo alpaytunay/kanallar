@@ -376,3 +376,13 @@ http://xbyte.lxi.be/vavo.php?ID=678261693
 https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/szchd.m3u8
 #EXTINF:-1 tvg-logo="",STAR HD (H265) (1)
 https://xbyte.lxi.be/vavo.php?ID=1134124382
+#EXTINF:-1 tvg-logo="",TV8 FHD (1)
+http://xbyte.lxi.be/vavo.php?ID=3849481299
+#EXTINF:-1 tvg-logo="",TV8 HD (1)
+http://xbyte.lxi.be/vavo.php?ID=1702470161
+#EXTINF:-1 tvg-logo="",TV8 RAW (1)
+http://xbyte.lxi.be/vavo.php?ID=1991010324
+#EXTINF:-1 tvg-logo="",TV8 SD (1)
+http://xbyte.lxi.be/vavo.php?ID=208162889
+#EXTINF:-1 tvg-logo="",4K TR: TV8 HD (1)
+http://xbyte.lxi.be/vavo.php?ID=2693299013
