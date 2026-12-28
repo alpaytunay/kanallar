@@ -3,10 +3,12 @@
 https://now-tv-m3u8.onrender.com/stream/nowtv.m3u8
 #EXTINF:-1 tvg-id="KANAL.D.HD.tr" tvg-name="Kanal D" tvg-logo="https://i.imgur.com/9o1atM6.png" group-title="ULUSAL KANALLAR",Kanal D
 https://demiroren.daioncdn.net/kanald/kanald.m3u8?app=kanald_web&ce=3#all
+#EXTINF:-1 tvg-id="StarTV.tr@SD" tvg-logo="https://i.imgur.com/9O3DHRB.png" group-title="Undefined",Star TV (Turkiye) (720p)
+https://dogus.daioncdn.net/startv/startv_720p.m3u8?app=a20ac41e-bdc3-4aa1-934d-26b484480ac9&ce=3&sid=8l4w3lst4co5
+#EXTINF:-1 tvg-id="ShowTV.tr@SD" tvg-logo="https://i.imgur.com/1l7SCCu.png" group-title="Undefined",Show TV (1080p) [Geo-blocked]
+https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showtv/showtv_1080p.m3u8
 #EXTINF:-1 group-title="ULUSAL KANALLAR",Star TV
 http://exchange.cdnrdn.com:9090/TR/startvhd-tr/index.m3u8?token=filbox_oztnvqmfK83KS
-#EXTINF:-1 tvg-id="pvr08e5grfsebfw" group-title="ULUSAL KANALLAR",Show TV
-http://exchange.cdnrdn.com:9090/TR/showtvhd-tr/index.m3u8?token=filbox_oztnvqmfK83KS
 #EXTINF:-1 tvg-id="2zkzbuscxwyjc4k" group-title="ULUSAL KANALLAR",ATV
 http://exchange.cdnrdn.com:9090/TR/atvhd-tr/index.m3u8?token=filbox_oztnvqmfK83KS
 #EXTINF:-1 tvg-id="af0zo9et4xguwsk" group-title="ULUSAL KANALLAR",TRT 1
@@ -364,6 +366,8 @@ http://xbyte.lxi.be/vavo.php?ID=1183258440
 http://xbyte.lxi.be/vavo.php?ID=1788503935
 #EXTINF:-1 tvg-logo="",VIASAT HISTORY HEVC (1)
 http://xbyte.lxi.be/vavo.php?ID=1165670263
+#EXTINF:-1 tvg-id="pvr08e5grfsebfw" group-title="ULUSAL KANALLAR",Show TV
+http://exchange.cdnrdn.com:9090/TR/showtvhd-tr/index.m3u8?token=filbox_oztnvqmfK83KS
 #EXTINF:-1,NOW TV
 https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv.m3u8
 #EXTINF:-1 tvg-logo="",4K TR: EPIC DRAMA (1)
