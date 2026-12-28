@@ -3,8 +3,8 @@
 https://now-tv-m3u8.onrender.com/stream/nowtv.m3u8
 #EXTINF:-1 tvg-logo="",KANAL D (6)
 https://xbyte.lxi.be/vavo.php?ID=387232860
-#EXTINF:-1 tvg-id="StarTV.tr@SD" tvg-logo="https://i.imgur.com/9O3DHRB.png" group-title="Undefined",Star TV (Turkiye) (720p)
-https://dogus.daioncdn.net/startv/startv_720p.m3u8?app=a20ac41e-bdc3-4aa1-934d-26b484480ac9&ce=3&sid=8l4w3lst4co5
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/star-tv-tr.png" group-title="Ulusal | FHD",STAR TV FHD (1)
+http://xbyte.lxi.be/vavo.php?ID=2020035128
 #EXTINF:-1 tvg-id="ShowTV.tr@SD" tvg-logo="https://i.imgur.com/1l7SCCu.png" group-title="Undefined",Show TV (1080p) [Geo-blocked]
 https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showtv/showtv_1080p.m3u8
 #EXTINF:-1 tvg-id="ATV.tr@SD" tvg-logo="https://i.imgur.com/HyVUwFC.png" group-title="General",ATV (Turkiye) (1080p)
@@ -27,16 +27,16 @@ https://hnpsechtsc.turknet.ercdn.net/xpnvudnlsv/cnbc-e/cnbc-e.m3u8
 https://live.artidijitalmedya.com/artidijital_kozatv/kozatv/chunks.m3u8
 #EXTINF:-1 tvg-name="Halk TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/halk-tv-tr.png" group-title="TÜM KANALLAR (A-Z Sıralı)" tvg-id="d1exl1gxity48nl",Halk TV
 https://halktv-live.daioncdn.net/halktv/halktv.m3u8#all
-#EXTINF:-1 tvg-name="Sozcu TV" tvg-logo="https://i.imgur.com/BxpdvsG.png" group-title="TÜM KANALLAR (A-Z Sıralı)",Sozcu TV
-https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/szchd.m3u8#all
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/szc-tv-tr.png" group-title="4K TR",4K TR: SOZCU TV (1)
+http://xbyte.lxi.be/vavo.php?ID=960578312
 #EXTINF:-1 tvg-id="DreamTurk.tr@SD" tvg-logo="https://i.imgur.com/vJ8VaZi.png" group-title="MÜZİK KANALLARI",Dream Turk
 https://live.duhnet.tv/S2/HLS_LIVE/dreamturknp/playlist.m3u8
 #EXTINF:-1 tvg-id="fc29p3wbp8wkgo4" group-title="ULUSAL KANALLAR",A2
 http://exchange.cdnrdn.com:9090/TR/a2hd-tr/index.m3u8?token=filbox_oztnvqmfK83KS
 #EXTINF:-1 tvg-id="Ekoturk.tr@SD" tvg-logo="https://www.dsmart.com.tr/epg/images/0x60/5ffc18c6cfef0b15933a8b65" group-title="HABER KANALLARI",Ekoturk
 https://cdn.ekoturk.net/hls/master.m3u8
-#EXTINF:-1 tvg-id="KRT.tr" tvg-name="KRT TV" tvg-logo="https://i.imgur.com/9ZKqdQJ.png" group-title="TÜM KANALLAR (A-Z Sıralı)",KRT TV
-https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/krthd.m3u8#all
+#EXTINF:-1 tvg-logo="https://dummyimage.com/200x200/111827/ffffff.png&text=KRT%20TV" group-title="Haber | Standart (Yedek)",KRT TV (7)
+http://xbyte.lxi.be/vavo.php?ID=3998379019
 #EXTINF:-1 tvg-id="FlashHaberTV.tr@SD" tvg-logo="" group-title="HABER KANALLARI",Flash Haber TV
 https://b01c02nl.mediatriple.net/videoonlylive/mtyycglqauzjhlive/broadcast_67c053c48829f.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="HaberGlobal.tr@SD" tvg-logo="https://i.imgur.com/fu6XeGS.png" group-title="HABER KANALLARI",Haber Global
@@ -368,6 +368,8 @@ http://exchange.cdnrdn.com:9090/TR/atvhd-tr/index.m3u8?token=filbox_oztnvqmfK83K
 http://exchange.cdnrdn.com:9090/TR/startvhd-tr/index.m3u8?token=filbox_oztnvqmfK83KS
 #EXTINF:-1 tvg-id="pvr08e5grfsebfw" group-title="ULUSAL KANALLAR",Show TV
 http://exchange.cdnrdn.com:9090/TR/showtvhd-tr/index.m3u8?token=filbox_oztnvqmfK83KS
+#EXTINF:-1 tvg-id="StarTV.tr@SD" tvg-logo="https://i.imgur.com/9O3DHRB.png" group-title="Undefined",Star TV (Turkiye) (720p)
+https://dogus.daioncdn.net/startv/startv_720p.m3u8?app=a20ac41e-bdc3-4aa1-934d-26b484480ac9&ce=3&sid=8l4w3lst4co5
 #EXTINF:-1 tvg-id="w7x32brlcz26ibb" group-title="ULUSAL KANALLAR",TV8
 http://exchange.cdnrdn.com:9090/TR/tv8hd-tr/index.m3u8?token=filbox_oztnvqmfK83KS
 #EXTINF:-1,NOW TV
@@ -386,3 +388,12 @@ http://xbyte.lxi.be/vavo.php?ID=1991010324
 http://xbyte.lxi.be/vavo.php?ID=208162889
 #EXTINF:-1 tvg-logo="",4K TR: TV8 HD (1)
 http://xbyte.lxi.be/vavo.php?ID=2693299013
+
+#EXTINF:-1 tvg-id="kanald" tvg-name="Kanal D -A-" tvg-logo="https://yt3.googleusercontent.com/PzOJKJhVUhYaGIpB79ya1FZaWNSlXGCG1ZXKd_q-yOh_8JbGT-dRiVWPz11UJEKpGFd49YhGjG8=s160-c-k-c0x00ffffff-no-rj" group-title="Ulusal",Kanal D -A-
+https://ghjkli.denek1544.workers.dev/izle/kanald-112.m3u8?token=9e5c95fa68d350498d72e1884b570e95
+#EXTINF:-1 tvg-name="Sozcu TV" tvg-logo="https://i.imgur.com/BxpdvsG.png" group-title="TÜM KANALLAR (A-Z Sıralı)",Sozcu TV
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/szchd.m3u8#all
+#EXTINF:-1 tvg-id="KRT.tr" tvg-name="KRT TV" tvg-logo="https://i.imgur.com/9ZKqdQJ.png" group-title="TÜM KANALLAR (A-Z Sıralı)",KRT TV
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/krthd.m3u8#all
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/szc-tv-tr.png" group-title="Haber | SD",SOZCU SZC TV SD (1)
+http://xbyte.lxi.be/vavo.php?ID=1098172953
