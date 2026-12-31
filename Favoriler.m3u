@@ -20,7 +20,7 @@ http://xbyte.lxi.be/vavo.php?ID=1702470161
 https://tv-trtbelgesel.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="BeyazTV.tr@SD" tvg-logo="https://i.imgur.com/uykIdML.png" group-title="Undefined",Beyaz TV (1080p)
 https://beyaztv-live.daioncdn.net/beyaztv/beyaztv.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/X7gNKxzY/367-3675294-kanal-7-avrupa-logo-hd-png-download-removebg-preview.png" group-title="ULUSAL KANALLAR",KANAL 7
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/X7gNKxzY/367-3675294-kanal-7-avrupa-logo-hd-png-download-removebg-preview.png" group-title="ULUSAL KANALLAR" tvg-id="a8t877hb0oandbv",KANAL 7
 https://kanal7-live.daioncdn.net/kanal7/kanal7_1080p.m3u8
 #EXTINF:-1 tvg-id="CNBCe.tr@SD" tvg-logo="https://s.cnbce.com/dist/images/logo-nav.png" group-title="HABER KANALLARI",CNBC-e
 https://hnpsechtsc.turknet.ercdn.net/xpnvudnlsv/cnbc-e/cnbc-e.m3u8
@@ -70,7 +70,7 @@ https://livetv.powerapp.com.tr/pturkslow/slow.smil/playlist.m3u8
 https://livetv.powerapp.com.tr/pturktaptaze/taptaze.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="PowerTurkTV.tr@SD" tvg-logo="https://i.imgur.com/9OPoXQG.png" group-title="MÜZİK KANALLARI",PowerTurk TV
 https://live.artidijitalmedya.com/artidijital_powerturktv/powerturktv/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://trthaberstatic.cdn.wp.trt.com.tr/static/images/logo.svg" group-title="HABER KANALLARI",TRT HABER
+#EXTINF:-1 tvg-logo="https://trthaberstatic.cdn.wp.trt.com.tr/static/images/logo.svg" group-title="HABER KANALLARI" tvg-id="in3p7jng04mr97m",TRT HABER
 https://tv-trthaber.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="TRTMuzik.tr@SD" tvg-logo="https://i.imgur.com/JgUzRH8.png" group-title="MÜZİK KANALLARI",TRT Muzik
 https://tv-trtmuzik.medya.trt.com.tr/master.m3u8
@@ -183,12 +183,12 @@ https://listen.powerapp.com.tr/pturkslow/slow.smil/chunks.m3u8
 #EXTINF:0 group-title="MÜZİK KANALLARI",TR-POWER LOVE
 #EXTVLCOPT:network-caching=1000
 https://listen.powerapp.com.tr/plove/love.smil/chunks.m3u8
-#EXTINF:0 group-title="MÜZİK KANALLARI",Power Türk
+#EXTINF:0 group-title="MÜZİK KANALLARI" tvg-id="82e4q3ribmz2mt1",Power Türk
 #EXTVLCOPT:network-caching=1000
 https://livetv.powerapp.com.tr/powerturkTV/powerturkhd.smil/playlists.m3u8
 #EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/p5dbJEyswRhx8ebhvf6T-4rmFZTkCiDrSdxb8K7cIoTOQesJ7Co022PxqMHl0vAYOARjaZ5LRBY" group-title="BELGESEL",Nat Geo Animals
 https://yt.alenkara.workers.dev/yt/NatGeoAnimals.m3u8
-#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/4o29ZduZnGmxuRtqNf50bJtzmUtWaeh4W4cYuEXvQBz887R75UMRboX4zbNe71EO4hGgwwnr" group-title="BELGESEL",National Geographic
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/4o29ZduZnGmxuRtqNf50bJtzmUtWaeh4W4cYuEXvQBz887R75UMRboX4zbNe71EO4hGgwwnr" group-title="BELGESEL" tvg-id="4em7b4br5vma9yj",National Geographic
 https://yt.alenkara.workers.dev/yt/NatGeo.m3u8
 #EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/vKoRCXW-DXApKXgoss_Sy50WilIi5Dk5jMHWJzvW2AkP8s4zpxvslHuKmSrzrSVxdX9ll8nX" group-title="BELGESEL",Discovery
 https://yt.alenkara.workers.dev/yt/discovery.m3u8
@@ -196,9 +196,9 @@ https://yt.alenkara.workers.dev/yt/discovery.m3u8
 https://yt.alenkara.workers.dev/yt/bizimevtv2000.m3u8
 #EXTINF:-1 tvg-logo="https://yt3.ggpht.com/xfEZjkOt4ZAltabZ4Of6niPktZJ9uJQI7C3T8pjEXzQBKgY1rkgxzyBoXUQlOjhtGePCYcq0MW4" group-title="ULUSAL KANALLAR",BENGUTURK
 https://yt.alenkara.workers.dev/yt/tvbenguturk.m3u8
-#EXTINF:-1 tvg-logo="https://yt3.ggpht.com/ytc/AIdro_kYr_pJ26fMpoQPKgJEACBiddx9WO4CV4akUE8yBzhrHMg" group-title="HABER KANALLARI",Bloomberg HT
+#EXTINF:-1 tvg-logo="https://yt3.ggpht.com/ytc/AIdro_kYr_pJ26fMpoQPKgJEACBiddx9WO4CV4akUE8yBzhrHMg" group-title="HABER KANALLARI" tvg-id="4nu4fjjhm0y6wqm",Bloomberg HT
 https://yt.alenkara.workers.dev/yt/bloomberght.m3u8
-#EXTINF:-1 tvg-logo="https://yt3.ggpht.com/9Hqnz42k04uQF15nx0Dk9sh6JtLWtVtzMIxp_W4TuxtUB2cq2Q515dnD095_muJUBjUhtRz70sA" group-title="HABER KANALLARI",FLASH HABER
+#EXTINF:-1 tvg-logo="https://yt3.ggpht.com/9Hqnz42k04uQF15nx0Dk9sh6JtLWtVtzMIxp_W4TuxtUB2cq2Q515dnD095_muJUBjUhtRz70sA" group-title="HABER KANALLARI" tvg-id="10bd6fhoe76yplp",FLASH HABER
 https://yt.alenkara.workers.dev/yt/FlashTVMedya.m3u8
 #EXTINF:-1 tvg-logo="https://yt3.ggpht.com/5-coJeWxxU9a8VNXv-X7fXpclUFJk2a4KXLdOUSADNIRfJDM2Shmc1eybhHL6nS_nYz4_yKFWVk" group-title="HABER KANALLARI",KRT
 https://yt.alenkara.workers.dev/yt/krtcanli.m3u8
@@ -241,13 +241,13 @@ https://bikanal-live.ercdn.net/bikanal/bikanal_1080p.m3u8
 #EXTINF:0 group-title="HABER KANALLARI",BENGÜ TÜRK
 #EXTVLCOPT:network-caching=1000
 https://tv.ensonhaber.com/benguturk/benguturk.m3u8
-#EXTINF:0 group-title="HABER KANALLARI",BLOOMBERG HT
+#EXTINF:0 group-title="HABER KANALLARI" tvg-id="4nu4fjjhm0y6wqm",BLOOMBERG HT
 #EXTVLCOPT:network-caching=1000
 https://tv.ensonhaber.com/bloomberght/bloomberght.m3u8
-#EXTINF:0 group-title="HABER KANALLARI",HABER GLOBAL
+#EXTINF:0 group-title="HABER KANALLARI" tvg-id="bwmpobxuqn2pz87",HABER GLOBAL
 #EXTVLCOPT:network-caching=1000
 https://ensonhaber-live.ercdn.net/haberglobal/haberglobal_720p.m3u8
-#EXTINF:-1 group-title="BELGESEL",TLC
+#EXTINF:-1 group-title="BELGESEL" tvg-id="9z32hgan37zhgr6",TLC
 http://176.65.153.66:6001/play/a01v/index.m3u8
 #EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/mgv0mC1bviOylGyuUOLveaJhWI1uGCaJ7gpLNAuIFtjcK_H13OsrKDIieTXYPnu7qpovt_peBA" group-title="BELGESEL",Animal Planet
 https://yt.alenkara.workers.dev/yt/animalplanet.m3u8
