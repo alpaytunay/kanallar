@@ -1,0 +1,479 @@
+#EXTM3U
+#EXTINF:-1 group-title="",TRT Türkü
+https://rd-trtturku.medya.trt.com.tr/master_128.m3u8
+#EXTINF:-1 group-title="",Radyo Gol
+https://edge1.radyotvonline.net/shoutcast/play/radyogol
+#EXTINF:-1 group-title="",A spor
+https://trkvz-radyolar.ercdn.net/asporradyo/chunklist.m3u8
+#EXTINF:-1 group-title="",Radyo Sputnik
+https://icecast-rian.cdnvideo.ru/voicestm
+#EXTINF:-1 group-title="",Radyo Şiran
+https://live.radyositesihazir.com/8078/stream
+#EXTINF:-1 group-title="",Kiss Türk
+https://kiss.radyotvonline.net/kissturk
+#EXTINF:-1 group-title="",Alem Fm
+https://turkmedya.radyotvonline.net/alemfmaac
+#EXTINF:-1 group-title="",TRT Radyo 1
+https://trt.radyotvonline.net/trt1
+#EXTINF:-1 group-title="",Power FM
+https://live.powerapp.com.tr/powerfmadver/mpeg/icecast.audio
+#EXTINF:-1 group-title="",Radyo Fenomen
+https://live.radyofenomen.com/fenomen/128/icecast.audio
+#EXTINF:-1 group-title="",Energy 2000
+https://free.rcast.net/73238
+#EXTINF:-1 group-title="",BAYRAM FM TURKEY
+https://sslyayin.netyayin.net/3442/stream
+#EXTINF:-1 group-title="",LALEGÜL FM
+https://icecast.netmedya.net/lalegulfm
+#EXTINF:-1 group-title="",TRT FM
+https://trt.radyotvonline.net/trtfm
+#EXTINF:-1 group-title="",Bloomberg HT Radyo
+https://bloomberghtradyo.radyotvonline.net/bloomberghtradyo
+#EXTINF:-1 group-title="",Ulusal Radyo
+https://radyo.ulusalkanal.net.tr/9302/stream
+#EXTINF:-1 group-title="",Süper FM 99.9
+https://yayin.superfmradyo.com.tr/superfm/stream
+#EXTINF:-1 group-title="",MEGASITE
+https://stream.netradyom.com/listen/megasite/radio.mp3
+#EXTINF:-1 group-title="",KRAL TÜRK FM
+https://live.radyositesihazir.com/8032/stream
+#EXTINF:-1 group-title="",REPLAY NEWS - Türkçe    Her 5 dakikada haber radyosu
+https://replaynewstr.ice.infomaniak.ch/replaynewstr-128.mp3
+#EXTINF:-1 group-title="",ULUSAL ARABESK
+https://radio.guventechnology.com/9334/stream
+#EXTINF:-1 group-title="",Azadi Fm
+https://amed.ozelip.com/8040/;
+#EXTINF:-1 group-title="",TürküRadyo
+https://yayin.turkhosted.com/4591/stream
+#EXTINF:-1 group-title="",RadioTEDU Rock
+https://stream.radiotedu.com/rock
+#EXTINF:-1 group-title="",Özel FM
+https://ozelfm.80.yayin.com.tr/;stream/1
+#EXTINF:-1 group-title="",TGRT FM
+https://icecasttgrt.ihlasdigitalassets.com/tgrtfm
+#EXTINF:-1 group-title="",DT NOSTALJİ
+https://canli.dtnostalji.com.tr/9999/stream
+#EXTINF:-1 group-title="",Radyo Karadeniz
+https://radyomar.80.yayin.com.tr/;
+#EXTINF:-1 group-title="",Mavi Boncuk Fm
+https://live.sinirsizhost.com.tr/8065/stream
+#EXTINF:-1 group-title="",Radyo Mori
+https://amed.ozelip.com/8040/stream
+#EXTINF:-1 group-title="",Gurbetçi FM
+https://live.radyositesihazir.com/8062/stream
+#EXTINF:-1 group-title="",Arabesk Vadisi
+https://arabeskv.80.yayin.com.tr/
+#EXTINF:-1 group-title="",Power Dance
+https://listen.powerapp.com.tr/powerdance/mpeg/icecast.audio
+#EXTINF:-1 group-title="",Karadenizim FM 101.9
+https://karadenizimfm.kesintisizyayin.com/9990/stream
+#EXTINF:-1 group-title="",Yaren FM
+https://yarenfmn.80.yayin.com.tr//stream
+#EXTINF:-1 group-title="",Radyo Fenomen Clubbin
+https://live.radyofenomen.com/fenomenclubbin/128/icecast.audio
+#EXTINF:-1 group-title="",24 Radyo
+https://radyo24.radyotvonline.net/radyo24
+#EXTINF:-1 group-title="",Star FM 95.5
+https://anadolu.liderhost.com.tr/9078/stream
+#EXTINF:-1 group-title="",Süleymanlı Haber
+https://radyo2.fkbs.com.tr/8048/stream
+#EXTINF:-1 group-title="",Espiye FM
+https://anadolu.liderhost.com.tr/9028/stream
+#EXTINF:-1 group-title="",Number 1 Türk Rap
+https://dijimedya.radyotvonline.net/turkrap
+#EXTINF:-1 group-title="",Solfej FM
+https://solfejfm.netradyo.tr/stream
+#EXTINF:-1 group-title="",KİSS MUSİKİ
+https://dijimedya.radyotvonline.net/radyomusiki
+#EXTINF:-1 group-title="",Heart FM Turkiye
+https://live.heartfm.com.tr/listen/heart_fm/128.aac
+#EXTINF:-1 group-title="",POWERTÜRK SLOW
+https://listen.powerapp.com.tr/powerturkslow/mpeg/icecast.audio
+#EXTINF:-1 group-title="",Radyo Sinerji
+https://radio.guventechnology.com/9994/stream
+#EXTINF:-1 group-title="",Radyo Viva
+https://edge1.radyotvonline.net/shoutcast/play/radyoviva
+#EXTINF:-1 group-title="",Erzincan Nostalji Radyo
+https://erzincannostalji.ozelip.com/8238/stream
+#EXTINF:-1 group-title="",İmbat FM
+https://radyo.medyahost.com.tr/8034/stream
+#EXTINF:-1 group-title="",VİZYON NOSTALJİ
+https://stream.netradyom.com/radio/7090/radio.mp3/;
+#EXTINF:-1 group-title="",DEDEMİN RADYOSU
+https://anadolu.liderhost.com.tr/9002/stream
+#EXTINF:-1 group-title="",MealFM
+https://eu4.fastcast4u.com/proxy/ilahifm/stream
+#EXTINF:-1 group-title="",Kalbe Dokunan Şarkılar
+https://live.sinirsizhost.com.tr/8058/stream
+#EXTINF:-1 group-title="",Radyo Göynük
+https://live.radyositesihazir.com/8030/stream
+#EXTINF:-1 group-title="",CGTN Türk Radyo
+https://criturk.radyotvonline.net/
+#EXTINF:-1 group-title="",Deva FM Oyun Havası
+https://radyo.radyoimza.com/8034/stream
+#EXTINF:-1 group-title="",Arabeskin Merkezi FM
+https://canli.arabeskinmerkezi.com/9180/stream
+#EXTINF:-1 group-title="",Eker Radyo
+https://anadolu.liderhost.com.tr/8066/stream
+#EXTINF:-1 group-title="",Rüzgar FM
+https://radyo.sohbetnette.com/stream
+#EXTINF:-1 group-title="",Fakir Fm
+https://live.radyositesihazir.com/1025/stream/
+#EXTINF:-1 group-title="",Kilis Sultan Radyo
+https://kilissul.80.yayin.com.tr//stream
+#EXTINF:-1 group-title="",BalkanikaFM
+https://cast6.asurahosting.com/proxy/kazanlak/stream
+#EXTINF:-1 group-title="",Arabesk FM
+https://yayin.radyodurak.com/8016/stream
+#EXTINF:-1 group-title="",Bayram FM
+https://sslyayin.netyayin.net/3442/stream/;stream.mp3
+#EXTINF:-1 group-title="",Enradio
+https://radyo1.radyo-dinle.tc/8098/stream
+#EXTINF:-1 group-title="",TRT Haber Radyo
+https://trt.radyotvonline.net/trthaber
+#EXTINF:-1 group-title="",Radyo Alevi Canlar
+https://alevifm.80.yayin.com.tr/
+#EXTINF:-1 group-title="",Radyo Ekin
+https://yayin.turkhosted.com/6006/stream
+#EXTINF:-1 group-title="",Max Fm 95.8 ‘Maximum Music'
+https://maxfm.radyotvonline.net/stream/164/;
+#EXTINF:-1 group-title="",Trt Spor
+https://rd-trtradyo1.medya.trt.com.tr/master_128.m3u8
+#EXTINF:-1 group-title="",HKÜ Radyo 106.8
+https://radio.hku.edu.tr/listen/hku_radyo/radio.mp3
+#EXTINF:-1 group-title="",Radyo44
+https://radyo44.80.yayin.com.tr/steram/
+#EXTINF:-1 group-title="",Virgin
+https://playerservices.streamtheworld.com/api/livestream-redirect/VIRGIN_RADIOAAC.aac
+#EXTINF:-1 group-title="",MASTİKA FM
+https://mastika1.80.yayin.com.tr/
+#EXTINF:-1 group-title="",SEÇ FM
+https://live.radyo.in/8066/stream
+#EXTINF:-1 group-title="",İstanbul FM Nostalji
+https://yayin.istanbulfm.com.tr/istanbulfm/nostalji/chunks.m3u8
+#EXTINF:-1 group-title="",oyunpiyat
+https://yayin.hostwin.net/8888/stream%20%20oyunpiyatfm
+#EXTINF:-1 group-title="",radyo mezopotamya
+https://anadolu.liderhost.com.tr/9404/stream
+#EXTINF:-1 group-title="",RADYO 24
+https://24arabesk.80.yayin.com.tr/
+#EXTINF:-1 group-title="",RADYO 44
+https://radyo44.80.yayin.com.tr/stream
+#EXTINF:-1 group-title="",radyo viva
+https://radyoviva.radyotvonline.net/radyovivaaac
+#EXTINF:-1 group-title="",HABER TÜRK RADYO
+https://haberturkradyo.radyotvonline.net/haberturkradyo
+#EXTINF:-1 group-title="",Radyo iyi
+https://radyoiyi.ozelip.com/8372/stream
+#EXTINF:-1 group-title="",LİDER FM - 87.5 ALEMİN LİDERİ
+https://wowza1.radyotvonline.com/shoutcast/liderfm.stream/chunklist_w1344400302.m3u8
+#EXTINF:-1 group-title="",Radyo Doğubayazıt FM 104.4
+https://radyo1.radyo-dinle.tc/8156/stream
+#EXTINF:-1 group-title="",Radyo Zile FM 93.5
+https://radyozile.ozelip.com/8114/stream
+#EXTINF:-1 group-title="",BAU RADYO
+https://ssl120.radyotelekom.com.tr/8106/stream.mp4
+#EXTINF:-1 group-title="",Radyo General Zonguldak
+https://anadolu.liderhost.com.tr/8014/stream
+#EXTINF:-1 group-title="",RADYO 75
+https://anadolu.liderhost.com.tr/8126/stream
+#EXTINF:-1 group-title="",RADYO 90
+https://live.radyo.in/9054/stream
+#EXTINF:-1 group-title="",Tarsus FM
+https://tarsusfm.80.yayin.com.tr//stream
+#EXTINF:-1 group-title="",KİSS GOLD TÜRK
+https://dijimedya.radyotvonline.net/goldturk
+#EXTINF:-1 group-title="",Mayday Records
+https://stream.maydayrecords.net/radio/8000/maydayrecords.mp3
+#EXTINF:-1 group-title="",RUN ON AİR
+https://stream.radio.co/s5865f80fd/listen
+#EXTINF:-1 group-title="",SOFT RADYO
+https://radyo.softradyo.com/1140/stream
+#EXTINF:-1 group-title="",Lig Radyo
+https://ligradyo.radyotvonline.net/ligradyo
+#EXTINF:-1 group-title="",KISS SPEED UP
+https://dijimedya.radyotvonline.net/speedup
+#EXTINF:-1 group-title="",95.1 TEMPO RADYO HATAY
+https://sslyayin.netyayin.net/tempo/stream
+#EXTINF:-1 group-title="",Radio Antalya
+https://my.radiolize.com/radio/8000/radio.mp3
+#EXTINF:-1 group-title="",KİSS GENÇ
+https://dijimedya.radyotvonline.net/gncradyo
+#EXTINF:-1 group-title="",RADYO SEVTEK
+https://sevtekfm.ozelip.com/8020/stream
+#EXTINF:-1 group-title="",Türk Rock FM
+https://yayin5.radyohizmeti.com/8090/stream;
+#EXTINF:-1 group-title="",BEST SLOW
+https://hepsibest.radyotvonline.net/bestslow
+#EXTINF:-1 group-title="",RADYO KOÇ
+https://stores.powerapp.com.tr/kocschool/mpeg/icecast.audio
+#EXTINF:-1 group-title="",Radyo Hakkın Sesi
+https://radio.mihr.com/radio/8010/hakkinsesi
+#EXTINF:-1 group-title="",Bil Web Radyo
+https://radyohost.ugnhosting.com/8014/stream
+#EXTINF:-1 group-title="",ÇEŞME VİKİNG RADYO
+https://ip169.ozelip.com/8432/stream
+#EXTINF:-1 group-title="",Veng RADYO
+https://live.radyo.in/8012/stream
+#EXTINF:-1 group-title="",Bizim Radyo
+https://yayin.bizimradyo.com/listen/bizim_radyo/radio.mp3
+#EXTINF:-1 group-title="",HEY RADYO
+https://usa4.fastcast4u.com/proxy/radyoizmirfm/mp3stream128
+#EXTINF:-1 group-title="",MK Radyo
+https://live.sinirsizhost.com.tr/8028/stream
+#EXTINF:-1 group-title="",Durak Türk Radyo TV
+https://live.sinirsizhost.com.tr/8046/stream
+#EXTINF:-1 group-title="",Radyo Devrek
+https://live.sinirsizhost.com.tr/8008/stream
+#EXTINF:-1 group-title="",Küpe FM
+https://icecast.netmedya.net/kupefm
+#EXTINF:-1 group-title="",Radyo Maksat
+https://live.sinirsizhost.com.tr/8038/stream
+#EXTINF:-1 group-title="",Kıyı Müzik
+https://kiyi.radioca.st/stream
+#EXTINF:-1 group-title="",Radyo Dede Bilişim Test Yayını
+https://live.sinirsizhost.com.tr/8080/stream
+#EXTINF:-1 group-title="",OMÜ Radyo
+https://omuradyo.ozelip.com/8042/stream
+#EXTINF:-1 group-title="",Radio Corax
+https://stream.coraxonline.com/rdcx128.mp3
+#EXTINF:-1 group-title="",SAN Radio
+https://radio.sannetwork.net/listen/sanradio/radio.mp3
+#EXTINF:-1 group-title="",Best of Number 1
+https://ssldyg2.radyotvonline.com/live/bestofyabanci.stream/chunklist_w273426829.m3u8
+#EXTINF:-1 group-title="",Radio Corax
+https://stream.coraxonline.com/rdcx128.aac
+#EXTINF:-1 group-title="",Dünyadan Sesler Radio
+https://stream.dodo.radio/dunyadansesler
+#EXTINF:-1 group-title="",Radyo Bi̇tli̇s Eren
+https://sslyayin.netyayin.net/1313/stream
+#EXTINF:-1 group-title="",KTU
+https://sslyayin.netyayin.net/radyoktu/stream/;type=mp3
+#EXTINF:-1 group-title="",RADYO D
+https://radyo.duhnet.tv/radyod
+#EXTINF:-1 group-title="",Radyo Dejavu
+https://radyodejavu.80.yayin.com.tr/stream
+#EXTINF:-1 group-title="",Radyo Taksi
+https://live.radyo.in/8006/stream
+#EXTINF:-1 group-title="",DanceLand Anthems
+https://likeradiostream.com/dancelandanthems
+#EXTINF:-1 group-title="",Tarkan
+https://stream.pcradio.ru/tarkan-hi
+#EXTINF:-1 group-title="",Radyo Gönül Mısraları
+https://radyo.gonulmisralari.com/listen/canli/radio.mp3
+#EXTINF:-1 group-title="",Radyo Ritim
+https://sslyayin.netyayin.net/erzurumritm
+#EXTINF:-1 group-title="",Radyovizyon FM 93.0
+https://stream.netradyom.com/radio/9300/radio.mp3
+#EXTINF:-1 group-title="",Vizyon Pulse
+https://stream.netradyom.com/radio/7050/radio.mp3
+#EXTINF:-1 group-title="",Radyo Kordelya
+https://radyo.medyahost.com.tr/8048/stream
+#EXTINF:-1 group-title="",Radyo Trio
+https://radyotrio.radyotvonline.net/radyotrio
+#EXTINF:-1 group-title="",Danceland
+https://likeradiostream.com/danceland
+#EXTINF:-1 group-title="",Gözlem fm
+https://radyogozlem.ozelip.net/8030/stream
+#EXTINF:-1 group-title="",Side FM
+https://sslyayin.netyayin.net/8155/;
+#EXTINF:-1 group-title="",Radyo Manavgat
+https://sslyayin.netyayin.net/8355/;
+#EXTINF:-1 group-title="",Acik Radyo
+https://stream.34bit.net/stream.mp3
+#EXTINF:-1 group-title="",ADA FM
+https://yayin.webfirmam.com/adafm.mp3
+#EXTINF:-1 group-title="",Radio Hayal
+https://anadolu.liderhost.com.tr/8058/stream
+#EXTINF:-1 group-title="",Gala FM Radyo
+https://live.radyositesihazir.com/8072/stream
+#EXTINF:-1 group-title="",Radyo Bilkent
+https://stream.netradyom.com/listen/radyobilkent/radio.mp3
+#EXTINF:-1 group-title="",Biber FM
+https://radyo1.radyo-dinle.tc/8142/stream
+#EXTINF:-1 group-title="",Bogazliyan FM
+https://radyo.radyoimza.com/8008/stream
+#EXTINF:-1 group-title="",Radyo Hidayet Çağı
+https://radio.mihr.com/radio/8000/radio.mp3
+#EXTINF:-1 group-title="",Loops Radio Elektronica Station
+https://ssl22.radyotelekom.com/8232/stream
+#EXTINF:-1 group-title="",Radyo Assos
+https://stream.radio.co/sb2e24edf5/listen
+#EXTINF:-1 group-title="",Radyo Kent
+https://kentfm955.ozelip.com/9306/stream
+#EXTINF:-1 group-title="",Evrensel FM
+https://evrenselfm.ozelip.com.tr/9996/stream
+#EXTINF:-1 group-title="",GencKralFM
+https://anadolu.liderhost.com.tr/8090/stream:8090/stream
+#EXTINF:-1 group-title="",Kıyı Gece
+https://gece.radioca.st/stream
+#EXTINF:-1 group-title="",Greatest Hits of All Time
+https://playerservices.streamtheworld.com/api/livestream-redirect/SC030_SO1AAC.aac
+#EXTINF:-1 group-title="",Gun FM
+https://ssl120.radyotelekom.com.tr/8130/stream
+#EXTINF:-1 group-title="",Gözde FM
+https://gozdefm.80.yayin.com.tr/stream
+#EXTINF:-1 group-title="",Hamsi FM
+https://anadolu.liderhost.com.tr/8028/stream
+#EXTINF:-1 group-title="",Hatay Asya Radyo
+https://sslyayin.netyayin.net/asya/stream
+#EXTINF:-1 group-title="",Radyo Nebi
+https://anadolu.liderhost.com.tr/9006/stream
+#EXTINF:-1 group-title="",Her An Kur'an Her An Mutluluk
+https://radio.mihr.com/radio/8050/radio.mp3
+#EXTINF:-1 group-title="",İmaj Pop 100.5
+https://stream.netradyom.com/listen/imajpop/radio.mp3
+#EXTINF:-1 group-title="",Kent fm Kirsehir
+https://radyo1.radyo-dinle.tc/8122/stream
+#EXTINF:-1 group-title="",Mihr Radio Ankara
+https://radio.mihr.com/radio/8020/radyoankara
+#EXTINF:-1 group-title="",Romantik SES Sakarya
+https://radyo.romantikses.com/romantiksessakary/stream
+#EXTINF:-1 group-title="",Nur FM
+https://yayin5.radyohizmeti.com/8106/stream
+#EXTINF:-1 group-title="",Süper 2 FM
+https://playerservices.streamtheworld.com/api/livestream-redirect/SUPER2_SC.mp3
+#EXTINF:-1 group-title="",Romantik Ses ISPARTA
+https://radyo.romantikses.com/romantiksesispart/stream
+#EXTINF:-1 group-title="",Radio Clubbin
+https://radioclu.80.yayin.com.tr/stream.nsv
+#EXTINF:-1 group-title="",Radio Fury Fusion
+https://radyo.turcloud.com.tr/listen/radio_fury_fusion/radio.mp3
+#EXTINF:-1 group-title="",Erzincan Cem Radyo
+https://erzincan.80.yayin.com.tr/stream
+#EXTINF:-1 group-title="",radio-ruby
+https://technoplayerserver.net/8078/stream
+#EXTINF:-1 group-title="",Radyo 70
+https://radyo70.80.yayin.com.tr/
+#EXTINF:-1 group-title="",Radyo Art
+https://anadolu.liderhost.com.tr/9338/stream
+#EXTINF:-1 group-title="",Radyo Bora
+https://live.radyo.in/9116/stream
+#EXTINF:-1 group-title="",MELODİ RADYO
+https://radyomelodi.80.yayin.com.tr/
+#EXTINF:-1 group-title="",Radyo Extra
+https://radyoext.80.yayin.com.tr/stream
+#EXTINF:-1 group-title="",Radyo Fresh
+https://canli.radyofresh.com/stream
+#EXTINF:-1 group-title="",RadioTEDU
+https://stream.radiotedu.com/radio
+#EXTINF:-1 group-title="",RadioTEDU Classic
+https://stream.radiotedu.com/classic
+#EXTINF:-1 group-title="",RadioTEDU Jazz
+https://stream.radiotedu.com/cazz
+#EXTINF:-1 group-title="",RadioTEDU Lo-Fi
+https://stream.radiotedu.com/lofi
+#EXTINF:-1 group-title="",Tüm Zamanların En İyileri
+https://playerservices.streamtheworld.com/api/livestream-redirect/GHOAT_TR128AAC.aac
+#EXTINF:-1 group-title="",RadioTEDU Energize
+https://stream.radiotedu.com/energize
+#EXTINF:-1 group-title="",Radyo Kafses
+https://radyo1.radyo-dinle.tc/8072/stream
+#EXTINF:-1 group-title="",Hemdem Radyo
+https://yayin.hemdemradyo.com/
+#EXTINF:-1 group-title="",Radyo Majör
+https://stream2.rtvtakip.com/8054/stream
+#EXTINF:-1 group-title="",Ostim Radyo
+https://stream.netradyom.com/radio/8010/radio.mp3%22
+#EXTINF:-1 group-title="",Radyo Paşa - Dinle Paşam!
+https://live.radyositesihazir.com/8054/stream
+#EXTINF:-1 group-title="",Radyo Nida
+https://anadolu.liderhost.com.tr/8106/stream
+#EXTINF:-1 group-title="",Radyo Soma FM
+https://radyo1.radyo-dinle.tc/8010/stream
+#EXTINF:-1 group-title="",Radyo SU
+https://radyo1.radyo-dinle.tc/8022/stream
+#EXTINF:-1 group-title="",Radyo Çağdaş
+https://icecast.netmedya.net/radyocagdas
+#EXTINF:-1 group-title="",HAYATMİX
+https://hayatmix.yayin.com.tr/mp3
+#EXTINF:-1 group-title="",Radyo1959
+https://radyo1.radyo-dinle.tc/8108/stream
+#EXTINF:-1 group-title="",Radyo 35
+https://yayin.turkhosted.com/6012/stream
+#EXTINF:-1 group-title="",Saklikent FM
+https://saklikentfm.ozelip.com/8082/stream
+#EXTINF:-1 group-title="",Siyah Fm
+https://radyo3.okeylisans.com/siyahfm/stream
+#EXTINF:-1 group-title="",Sun Radyo
+https://tr2.socialsmart.tv/tepemedya/sunradyo/icecast.audio
+#EXTINF:-1 group-title="",RADYO AKDENIZ
+https://yayin.radyoakdeniz.com/9470/stream
+#EXTINF:-1 group-title="",Tutak FM
+https://radyo1.radyo-dinle.tc/8078/stream
+#EXTINF:-1 group-title="",Yörük FM
+https://tr2.socialsmart.tv/tepemedya/yorukfm/icecast.audio
+#EXTINF:-1 group-title="",KİSS SLOW
+https://radyo.slmbilisim.net/8004/stream
+#EXTINF:-1 group-title="",Radio Bliss
+https://canli.hidayetradyolari.com/listen/radio_bliss/radio.mp3
+#EXTINF:-1 group-title="",Show radio
+https://edge1.radyotvonline.net/shoutcast/play/showradyo
+#EXTINF:-1 group-title="",Hit Radyo
+https://yayin.radyomadyo.com/hitradyo
+#EXTINF:-1 group-title="",Pop Time
+https://yayin.radyomadyo.com/poptime
+#EXTINF:-1 group-title="",Radio Mix
+https://yayin.radyomadyo.com/radiomix
+#EXTINF:-1 group-title="",Kıyı Türkçe
+https://kiyiturk.radioca.st/stream
+#EXTINF:-1 group-title="",Coastiva Radio
+https://radio.coastiva.travel/listen/coastiva_radio/radio.mp3
+#EXTINF:-1 group-title="",Bodrum Fm
+https://live.bodrumfm.org/stream.mp3
+#EXTINF:-1 group-title="",ST Endüstri Radyo
+https://endustriradyo.radyotvonline.net/endustriradyo
+#EXTINF:-1 group-title="",Radyo Tutkal
+https://live.radyositesihazir.com/8034/stream
+#EXTINF:-1 group-title="",Loops Radio Techno
+https://ip179.ozelip.com/7688//asistan/stream/
+#EXTINF:-1 group-title="",EZGİ RADYO
+https://sslyayin.netyayin.net/elazigezgiradyo/stream/;
+#EXTINF:-1 group-title="",Radyo Karakoçan
+https://radyokarakocan.ozelip.com/8006/stream
+#EXTINF:-1 group-title="",Kafa Radyo
+https://radyofitrat.radyotvonline.net/
+#EXTINF:-1 group-title="",Radio Apex
+https://radio.cast.click/radio/8000/radioapex.flac
+#EXTINF:-1 group-title="",Radyo Mavi Denizim
+https://live.radyositesihazir.com/8076/stream
+#EXTINF:-1 group-title="",RADYO ATILIM
+https://listen.powerapp.com.tr/radyoatilim/mpeg/icecast.audio
+#EXTINF:-1 group-title="",Elazığ Mavi Radyo
+https://yayin.turkhosted.com/6066/stream
+#EXTINF:-1 group-title="",RADYO BAŞAKŞEHİR
+https://icecast.netmedya.net/rbasaksehir
+#EXTINF:-1 group-title="",Gönül FM 97.3
+https://sslyayin.netyayin.net/gonulfm/stream
+#EXTINF:-1 group-title="",Karadut Fm
+https://yayin5.radyohizmeti.com/9982/stream
+#EXTINF:-1 group-title="",RADYO ZERGAN (47)
+https://sslyayin.netyayin.net/radyozergan/;
+#EXTINF:-1 group-title="",Radio Glamorize
+https://live.radioglamorize.com/stream1
+#EXTINF:-1 group-title="",Mekke Fm
+https://radyodinle.cansuyufm.com/17175/stream;
+#EXTINF:-1 group-title="",Kıyı Caz
+https://caz.radioca.st/stream
+#EXTINF:-1 group-title="",imaj fm
+https://sslyayin.netyayin.net/imajfm/stream/;stream.mp3
+#EXTINF:-1 group-title="",DREAM TÜRK
+https://radyo.duhnet.tv/dreamturk
+#EXTINF:-1 group-title="",WerrOzan FM
+https://werrad.io/stream
+#EXTINF:-1 group-title="",RADYO ESTÜ
+https://ssl120.radyotelekom.com.tr/8024/stream
+#EXTINF:-1 group-title="",FRİGBO
+https://station.frigbo.com/listen/frigbo/radio.mp3
+#EXTINF:-1 group-title="",Mega Radyo FM 97.7
+https://dinle.megaradyoiskenderun.com/8024/stream
+#EXTINF:-1 group-title="",Loops Radio House Station
+https://loopsdeep.ozelip.com/7806/stream
+#EXTINF:-1 group-title="",RADYO SAHİL
+https://radyo1.radyo-dinle.tc/8056/stream
+#EXTINF:-1 group-title="",RADYO B
+https://radyob.ozelip.com.tr/8042/stream
+#EXTINF:-1 group-title="",Tempo FM 101.5
+https://live.radyo.in/8062/stream
+#EXTINF:-1 group-title="",Radyo Ender
+https://embed.tawk.to/_s/v4/assets/audio/chat_sound.mp3
